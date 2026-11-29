@@ -134,8 +134,19 @@ python app.py
 
 ## 👤 Author
 
-**Dhruvit akola**
-GitHub: [@dhruvitakola555](https://github.com/dhruvitakola555)
+1. Dhruvit Akola  
+2. Sathiya Dharmik  
+3. Nakum Sanket  
+4. Devang Satodiya 
+5. Patel Akshat  
+6. Patel Krishn 
+
+
+GitHub:  [@dhruvitakola555](https://github.com/dhruvitakola555)@
+         [@sathiyadharmik74](https://github.com/sathiyadharmik74-eng/Aiml.git)@
+         [@devang8107](https://github.com/devang8107-ui/AIML-PROJECT.git)@
+         [@krishnapatel5355](https://github.com/krishnapatel5355-svg/AIML-PROJECT.git)@
+         [@sanketnakum14](https://github.com/sanket1412-sn/AIML-PROJECT.git)@
 
 ---
 
