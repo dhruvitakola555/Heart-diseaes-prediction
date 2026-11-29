@@ -147,6 +147,7 @@ GitHub:  [@dhruvitakola555](https://github.com/dhruvitakola555)@
          [@devang8107](https://github.com/devang8107-ui/AIML-PROJECT.git)@
          [@krishnapatel5355](https://github.com/krishnapatel5355-svg/AIML-PROJECT.git)@
          [@sanketnakum14](https://github.com/sanket1412-sn/AIML-PROJECT.git)@
+         [@patelakshat9102006](https://github.com/patelakshat910/AIML-PROJECT.git)@
 
 ---
 
